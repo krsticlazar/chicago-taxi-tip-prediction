@@ -18,6 +18,14 @@ py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
+## Setup on macOS or Linux
+
+The following Python 3.13 commands use the standard library venv and pip. This path has not been run locally in this Windows workspace.
+
+```sh
+python3.13 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
 ## Data
 
 Download the dataset from Kaggle and extract the CSV to `data/Taxi_Trips_-_2024_20240408.csv` in the repository. See [the Kaggle download page](https://www.kaggle.com/datasets/adelanseur/taxi-trips-chicago-2024) and [the dataset notes](data/data.md).
