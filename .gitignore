@@ -1,0 +1,13 @@
+.claude/settings.local.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+/Taxi_Trips_-_2024_20240408.csv
+/data/*
+!/data/data.md
