@@ -1,31 +1,29 @@
-# Chicago Taxi Tip Prediction
+# Predviđanje napojnice za taksi vožnje u Čikagu
 
-This machine learning course project uses regression to predict the tip amount in US dollars for Chicago taxi trips paid by card. It compares individual models and ensembles and evaluates the effect of dimensionality reduction.
+[English](README_en.md)
 
-## Python setup
+Projekat iz predmeta Mašinsko učenje. Cilj je da se proceni iznos napojnice u dolarima za taksi vožnje u Čikagu plaćene karticom, na osnovu podataka poznatih na kraju vožnje: cene, trajanja, dužine, lokacije, vremena polaska i taksi kompanije.
 
-Run these commands in PowerShell from the repository root using Python 3.13 and uv.
+Zadatak je regresija na javnim podacima o taksi vožnjama u Čikagu iz 2024. Porede se pojedinačni modeli i ansambli, a ispituje se i uticaj redukcije dimenzionalnosti.
 
-```powershell
-uv venv --python 3.13 .venv
-uv pip install --python .venv\Scripts\python.exe -r requirements.txt
-```
+## Tehnologije
 
-With the Windows Python launcher and pip, use these commands instead.
+- Python 3.13
+- Jupyter Notebook
+- pandas, NumPy, scikit-learn, matplotlib
 
-```powershell
-py -3.13 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
+## Podaci
 
-## Setup on macOS or Linux
+Skup podataka [Taxi Trips Chicago 2024](https://www.kaggle.com/datasets/adelanseur/taxi-trips-chicago-2024) preuzima se sa Kaggle-a. CSV fajl se smešta na putanju `data/Taxi_Trips_-_2024_20240408.csv`. Podaci nisu deo repozitorijuma.
 
-The following Python 3.13 commands use the standard library venv and pip. This path has not been run locally in this Windows workspace.
+## Pokretanje
 
-```sh
-python3.13 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-```
-## Data
+1. U korenu repozitorijuma napraviti okruženje i instalirati pakete:
 
-Download the dataset from Kaggle and extract the CSV to `data/Taxi_Trips_-_2024_20240408.csv` in the repository. See [the Kaggle download page](https://www.kaggle.com/datasets/adelanseur/taxi-trips-chicago-2024) and [the dataset notes](data/data.md).
+   ```powershell
+   py -3.13 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+
+2. Otvoriti `chicago_taxi_tip_prediction.ipynb` (srpski) ili `chicago_taxi_tip_prediction_en.ipynb` (engleski) u Jupyter-u ili u VS Code-u sa ekstenzijama Python i Jupyter.
+3. Izabrati `.venv` kao kernel i pokrenuti sve ćelije redom (**Run All**).
