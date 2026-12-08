@@ -1,4 +1,7 @@
-"""Print the CSV header and an optional seeded random sample of up to 20 rows."""
+"""Print the header and a seeded random sample (default 0 rows, maximum 20); use ``--n 0`` for header only.
+
+Run ``py etl/header_sample.py [--n N] [--csv PATH] [--seed N]`` (default CSV: repository snapshot).
+"""
 
 import argparse
 import csv
@@ -34,7 +37,7 @@ def header_sample(path, size, seed):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--csv", type=Path, default=DEFAULT_CSV)
-    parser.add_argument("--n", type=int, default=5, help="sample size, use 0 for header only (default: 5)")
+    parser.add_argument("--n", type=int, default=0, help="sample size, use 0 for header only (default: 0)")
     parser.add_argument("--seed", type=int, default=42, help="random seed (default: 42)")
     args = parser.parse_args()
     try:

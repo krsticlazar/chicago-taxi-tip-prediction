@@ -1,4 +1,4 @@
-"""Print bounded JSON aggregates for the Chicago taxi trip snapshot."""
+"""Print bounded JSON aggregates; run with ``py etl/audit_data.py [--csv PATH]`` (default: repository snapshot)."""
 
 import argparse
 import csv

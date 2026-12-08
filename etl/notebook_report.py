@@ -1,4 +1,4 @@
-"""Print notebook sources and plain-text outputs of code cells tagged 'report'."""
+"""Print notebook sources and tagged report text; run ``py etl/notebook_report.py NOTEBOOK.ipynb`` (notebook path required)."""
 
 import argparse
 import json

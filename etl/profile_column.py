@@ -1,4 +1,4 @@
-"""Print JSON aggregates for one CSV column."""
+"""Print column aggregates; run ``py etl/profile_column.py --column NAME [--csv PATH]`` (default: repository snapshot)."""
 
 import argparse
 import csv

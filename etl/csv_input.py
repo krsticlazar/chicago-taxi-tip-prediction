@@ -1,4 +1,4 @@
-"""Shared CSV path and parsing rules for local ETL checks."""
+"""Import ``DEFAULT_CSV``, ``read_header`` and ``data_rows`` in local ETL scripts; this helper has no CLI."""
 
 import csv
 from pathlib import Path

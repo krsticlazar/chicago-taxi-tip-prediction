@@ -1,4 +1,4 @@
-"""Print a local file's byte count and SHA-256 without displaying its content."""
+"""Print a file's byte count and SHA-256; run ``py etl/fingerprint.py [PATH]`` or ``--csv PATH`` (default: repository snapshot)."""
 
 import argparse
 import hashlib
