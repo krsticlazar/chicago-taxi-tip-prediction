@@ -6,6 +6,19 @@ A Machine Learning course project. The goal is to estimate the tip amount in US 
 
 The task is regression on public 2024 Chicago taxi trip data. It compares individual models with ensembles and examines the effect of dimensionality reduction.
 
+## Results
+
+The last fifth of the trips (from 20 February 2024) is reserved as the test set and used only for the final evaluation and error analysis. The models were chosen by cross-validation grouped by taxi. The metric is mean absolute error (MAE) in US dollars.
+
+| Model | Validation MAE | Test MAE |
+| --- | ---: | ---: |
+| HGB with Lasso feature selection | 1.6466 | 1.5234 |
+| Stacking (Ridge, Random Forest, HGB) | 1.6558 | 1.5329 |
+| Fixed percentage of the fare | 2.0523 | 1.9335 |
+| Median | 3.6208 | 3.5819 |
+
+The test MAE difference (HGB minus stacking) is -0.94 cents per trip, with a 95% confidence interval from -1.18 to -0.70 cents. A negative difference means that HGB has the lower error.
+
 ## Technologies
 
 - Python 3.13
@@ -27,3 +40,5 @@ Download the [Taxi Trips Chicago 2024](https://www.kaggle.com/datasets/adelanseu
 
 2. Open `chicago_taxi_tip_prediction_en.ipynb` (English) or `chicago_taxi_tip_prediction.ipynb` (Serbian) in Jupyter or in VS Code with the Python and Jupyter extensions.
 3. Select `.venv` as the kernel and run all cells in order (**Run All**).
+
+The whole notebook takes about 55 minutes on a laptop with 32 logical cores and 31 GB of memory; training the stacking models takes the longest. Random steps use fixed seeds, and package versions are listed in `requirements.txt`. Training times depend on the computer.
