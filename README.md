@@ -1,6 +1,6 @@
 # Predviđanje napojnice za taksi vožnje u Čikagu
 
-[English](README_en.md)
+[English](en/README.md)
 
 Projekat iz predmeta Mašinsko učenje. Cilj je da se proceni iznos napojnice u dolarima za taksi vožnje u Čikagu plaćene karticom, na osnovu podataka poznatih na kraju vožnje: cene, trajanja, dužine, lokacije, vremena polaska i taksi kompanije.
 
@@ -38,7 +38,7 @@ Skup podataka [Taxi Trips Chicago 2024](https://www.kaggle.com/datasets/adelanse
    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
 
-2. Otvoriti `chicago_taxi_tip_prediction.ipynb` (srpski) ili `chicago_taxi_tip_prediction_en.ipynb` (engleski) u Jupyter-u ili u VS Code-u sa ekstenzijama Python i Jupyter.
+2. Otvoriti `chicago_taxi_tip_prediction.ipynb` (srpski) ili `en/chicago_taxi_tip_prediction_en.ipynb` (engleski) u Jupyter-u ili u VS Code-u sa ekstenzijama Python i Jupyter.
 3. Izabrati `.venv` kao kernel i pokrenuti sve ćelije redom (**Run All**).
 
 Cela sveska se izvršava oko 55 minuta na laptopu sa 32 logička jezgra i 31 GB memorije, a najduže traje obučavanje stacking modela. Slučajni postupci imaju fiksno seme, a verzije paketa su navedene u `requirements.txt`. Vremena obučavanja zavise od računara.

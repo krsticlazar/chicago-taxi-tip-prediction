@@ -1,6 +1,6 @@
 # Chicago Taxi Tip Prediction
 
-[Srpski](README.md)
+[Srpski](../README.md)
 
 A Machine Learning course project. The goal is to estimate the tip amount in US dollars for card-paid taxi trips in Chicago from what is known at the end of a trip: fare, duration, distance, location, departure time and taxi company.
 
@@ -27,7 +27,7 @@ The test MAE difference (HGB minus stacking) is -0.94 cents per trip, with a 95%
 
 ## Data
 
-Download the [Taxi Trips Chicago 2024](https://www.kaggle.com/datasets/adelanseur/taxi-trips-chicago-2024) dataset from Kaggle. Place the CSV file at `data/Taxi_Trips_-_2024_20240408.csv`. The data is not part of the repository.
+Download the [Taxi Trips Chicago 2024](https://www.kaggle.com/datasets/adelanseur/taxi-trips-chicago-2024) dataset from Kaggle. Place the CSV file at `data/Taxi_Trips_-_2024_20240408.csv` in the repository root. The data is not part of the repository.
 
 ## Running
 
@@ -38,7 +38,7 @@ Download the [Taxi Trips Chicago 2024](https://www.kaggle.com/datasets/adelanseu
    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
 
-2. Open `chicago_taxi_tip_prediction_en.ipynb` (English) or `chicago_taxi_tip_prediction.ipynb` (Serbian) in Jupyter or in VS Code with the Python and Jupyter extensions.
+2. Open `en/chicago_taxi_tip_prediction_en.ipynb` (English) or `chicago_taxi_tip_prediction.ipynb` (Serbian) in Jupyter or in VS Code with the Python and Jupyter extensions.
 3. Select `.venv` as the kernel and run all cells in order (**Run All**).
 
 The whole notebook takes about 55 minutes on a laptop with 32 logical cores and 31 GB of memory; training the stacking models takes the longest. Random steps use fixed seeds, and package versions are listed in `requirements.txt`. Training times depend on the computer.
