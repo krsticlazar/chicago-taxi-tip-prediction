@@ -25,20 +25,40 @@ Razlika MAE na testu (HGB minus stacking) je -0,94 centa po vožnji, uz 95% inte
 - Jupyter Notebook
 - pandas, NumPy, scikit-learn, matplotlib
 
-## Podaci
+## Pregled bez pokretanja
 
-Skup podataka [Taxi Trips Chicago 2024](https://www.kaggle.com/datasets/adelanseur/taxi-trips-chicago-2024) preuzima se sa Kaggle-a. CSV fajl se smešta na putanju `data/Taxi_Trips_-_2024_20240408.csv`. Podaci nisu deo repozitorijuma.
+Izveštaj je sveska [`chicago_taxi_tip_prediction.ipynb`](chicago_taxi_tip_prediction.ipynb). Sačuvana je sa svim tabelama i grafikonima, pa može da se čita direktno na GitHub-u.
 
-## Pokretanje
+## Uputstvo za pokretanje
 
-1. U korenu repozitorijuma napraviti okruženje i instalirati pakete:
+Potrebni su Git i Python 3.13. Komande su za PowerShell na Windows-u.
+
+1. Preuzeti projekat i ući u njegov folder:
+
+   ```powershell
+   git clone https://github.com/krsticlazar/chicago-taxi-tip-prediction.git
+   cd chicago-taxi-tip-prediction
+   ```
+
+2. Preuzeti skup podataka [Taxi Trips Chicago 2024](https://www.kaggle.com/datasets/adelanseur/taxi-trips-chicago-2024) sa Kaggle-a, raspakovati ga i CSV fajl staviti u folder `data`. Putanja treba da bude `data/Taxi_Trips_-_2024_20240408.csv`. Podaci nisu u repozitorijumu zbog veličine (oko 340 MB). Kolone su opisane u [data/data.md](data/data.md).
+
+3. Napraviti okruženje i instalirati pakete:
 
    ```powershell
    py -3.13 -m venv .venv
    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
 
-2. Otvoriti `chicago_taxi_tip_prediction.ipynb` (srpski) ili `en/chicago_taxi_tip_prediction_en.ipynb` (engleski) u Jupyter-u ili u VS Code-u sa ekstenzijama Python i Jupyter.
-3. Izabrati `.venv` kao kernel i pokrenuti sve ćelije redom (**Run All**).
+4. Otvoriti svesku:
 
-Cela sveska se izvršava oko 55 minuta na laptopu sa 32 logička jezgra i 31 GB memorije, a najduže traje obučavanje stacking modela. Slučajni postupci imaju fiksno seme, a verzije paketa su navedene u `requirements.txt`. Vremena obučavanja zavise od računara.
+   ```powershell
+   .\.venv\Scripts\python.exe -m jupyter lab chicago_taxi_tip_prediction.ipynb
+   ```
+
+   Može i u VS Code-u sa ekstenzijama Python i Jupyter. Tada za kernel treba izabrati `.venv`.
+
+5. Pokrenuti sve ćelije redom (**Run > Run All Cells**).
+
+Cela sveska se izvršava oko 55 minuta na laptopu sa 32 logička jezgra i 31 GB memorije. Najduže traje obučavanje stacking modela. Rezultati su ponovljivi jer je seme fiksno, a verzije paketa su zadate u `requirements.txt`. Vremena obučavanja zavise od računara.
+
+Engleska verzija sveske je [`en/chicago_taxi_tip_prediction_en.ipynb`](en/chicago_taxi_tip_prediction_en.ipynb).

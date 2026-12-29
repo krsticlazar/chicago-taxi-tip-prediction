@@ -25,20 +25,40 @@ The test MAE difference (HGB minus stacking) is -0.94 cents per trip, with a 95%
 - Jupyter Notebook
 - pandas, NumPy, scikit-learn, matplotlib
 
-## Data
+## Reading without running
 
-Download the [Taxi Trips Chicago 2024](https://www.kaggle.com/datasets/adelanseur/taxi-trips-chicago-2024) dataset from Kaggle. Place the CSV file at `data/Taxi_Trips_-_2024_20240408.csv` in the repository root. The data is not part of the repository.
+The report is the notebook [`chicago_taxi_tip_prediction_en.ipynb`](chicago_taxi_tip_prediction_en.ipynb). It is saved with all tables and figures, so it can be read directly on GitHub.
 
-## Running
+## How to run
 
-1. Create an environment in the repository root and install the packages:
+Git and Python 3.13 are required. The commands are for PowerShell on Windows.
+
+1. Download the project and enter its folder:
+
+   ```powershell
+   git clone https://github.com/krsticlazar/chicago-taxi-tip-prediction.git
+   cd chicago-taxi-tip-prediction
+   ```
+
+2. Download the [Taxi Trips Chicago 2024](https://www.kaggle.com/datasets/adelanseur/taxi-trips-chicago-2024) dataset from Kaggle, extract it and put the CSV file in the `data` folder in the repository root. The path should be `data/Taxi_Trips_-_2024_20240408.csv`. The data is not in the repository because of its size (about 340 MB). The columns are described in [data/data.md](../data/data.md).
+
+3. Create an environment and install the packages:
 
    ```powershell
    py -3.13 -m venv .venv
    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
 
-2. Open `en/chicago_taxi_tip_prediction_en.ipynb` (English) or `chicago_taxi_tip_prediction.ipynb` (Serbian) in Jupyter or in VS Code with the Python and Jupyter extensions.
-3. Select `.venv` as the kernel and run all cells in order (**Run All**).
+4. Open the notebook:
 
-The whole notebook takes about 55 minutes on a laptop with 32 logical cores and 31 GB of memory; training the stacking models takes the longest. Random steps use fixed seeds, and package versions are listed in `requirements.txt`. Training times depend on the computer.
+   ```powershell
+   .\.venv\Scripts\python.exe -m jupyter lab en/chicago_taxi_tip_prediction_en.ipynb
+   ```
+
+   VS Code with the Python and Jupyter extensions also works. In that case, select `.venv` as the kernel.
+
+5. Run all cells in order (**Run > Run All Cells**).
+
+The whole notebook takes about 55 minutes on a laptop with 32 logical cores and 31 GB of memory. Training the stacking models takes the longest. The results are reproducible because the seed is fixed and package versions are pinned in `requirements.txt`. Training times depend on the computer.
+
+The Serbian edition is [`chicago_taxi_tip_prediction.ipynb`](../chicago_taxi_tip_prediction.ipynb).
